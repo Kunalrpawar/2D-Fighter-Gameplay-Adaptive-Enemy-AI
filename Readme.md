@@ -1,10 +1,10 @@
 A game about a player fighting an AI opponent with improved AI behavior and jump mechanics.
-# Enhanced AI behavior with learning and adaptation
-# Added jump mechanics for the player character
+ Enhanced AI behavior with learning and adaptation
+Added jump mechanics for the player character
 
-# Refined combat controls and feedback messages
-# Improved game loop and event handling
-# AI chatting feature 
+ Refined combat controls and feedback messages
+Improved game loop and event handling
+ AI chatting feature 
 
 to run the game, ensure you have Pygame installed and execute game_engine.py.
 
